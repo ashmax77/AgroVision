@@ -98,9 +98,3 @@ Each folder has a short README describing what belongs there.
 - Full multi-crop production SaaS  
 - Treating high accuracy on controlled-only test sets as success  
 - Shipping large datasets or model weights in git  
-
----
-
-## License
-
-To be decided. Dataset licenses (PlantVillage, PlantDoc) must be respected independently of this repository’s license.
